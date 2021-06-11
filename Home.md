@@ -1,3 +1,3 @@
 Welcome to the JavaKamp wiki!
-UML component diagram
-![](https://online.visual-paradigm.com/community/share/hrms-kvmmwqo51)
+
+UML component diagram![UML Component](https://res.cloudinary.com/coderbaydi/image/upload/v1623424268/Screen_Shot_2021-06-11_at_18.10.17_xch387.png)
